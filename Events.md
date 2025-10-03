@@ -1,6 +1,5 @@
 # ClientRespawnEventCallback
-
-Equivalent to (Neo)Forge's ClientPlayerNetworkEvent.Clone
+Fires on the client side when the player respawns. Equivalent to (Neo)Forge's ClientPlayerNetworkEvent.Clone
 
 _**Example:**_
 
