@@ -1,4 +1,5 @@
 # ClientRespawnEventCallback
+_Fabric Only_
 Fires on the client side when the player respawns. Equivalent to (Neo)Forge's ClientPlayerNetworkEvent.Clone
 
 _**Example:**_
