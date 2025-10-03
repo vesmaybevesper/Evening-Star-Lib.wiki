@@ -1,0 +1,1 @@
+`ESLPositionUtils.posAtRanScreenEdge()`: Returns a `Vec2f` / `Vec2` of a random position along the edge of the game window.
