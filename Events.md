@@ -1,4 +1,4 @@
-# ClientRespawnEventCallback:
+# ClientRespawnEventCallback
 
 Equivalent to (Neo)Forge's ClientPlayerNetworkEvent.Clone
 
