@@ -16,10 +16,12 @@ _Fabric Only_
 Fires when a level is loaded (Client & Server)
 
 _**Example:**_
+
 `LevelEvents.Load.LOAD.register((LevelEvents.Load event) -> { // Your code here });`
 
 ## Unload
 Fires when a level is unloaded (Client & Server)
 
 _**Example:**_
+
 ``LevelEvents.Unload.UNLOAD.register((LevelEvents.Unload event) -> { // Your code here });``
