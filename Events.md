@@ -8,3 +8,12 @@ _**Example:**_
 `ClientRespawnEventCallback.EVENT.register((gamemode, oldPlayer, newPlayer, connection) -> {
 // your code here
 });`
+
+# LevelEvents
+_Fabric Only_
+
+## Load
+Fires when a level is loaded (Client & Server)
+
+## Unload
+Fires when a level is unloaded (Client & Server)
