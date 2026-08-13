@@ -4,7 +4,7 @@
 
 `ESLModChecks.isSodiumLike()`: Returns a boolean representing if Sodium, Embeddium, or Rubidium is present on the client or not.
 
-`ESLModChecks.sodiumLikeTyoe()`: Returns a String of the name of which Sodium-like mod is present. Runs `isSodiumLike` within itself.
+`ESLModChecks.sodiumLikeTyoe()`: Returns a String of the name of which Sodium-like mod is present. Runs `isSodiumLike()` within itself.
 
 _**Deprecated**_
 
