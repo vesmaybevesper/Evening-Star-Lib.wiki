@@ -1,3 +1,5 @@
+# FASTJSON 2
+
 ```java
     public static ConfigClassHandler<Config> HANDLER = ConfigClassHandler.createBuilder(Config.class)
             .id(Identifier.fromNamespaceAndPath(MOD_ID, "config"))
