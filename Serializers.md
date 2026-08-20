@@ -7,7 +7,7 @@
             .build();
 ```
 
-### JSON5
+## JSON5
 
 FastJSON2 doesn't offer any support for JSON5. If you need/want JSON5 for any reason, I would suggest continuing to use YACL's built-in Gson serializer. If you are migrating from a Json5 config back to a regular Json here is an example of how to auto migrate your user's configs from my mod <a href="https://modrinth.com/mod/aiutd">Am I Up To Date?:
 
