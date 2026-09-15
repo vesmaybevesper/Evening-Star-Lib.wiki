@@ -1,3 +1,6 @@
+# Cloth Config
+_Coming Soon!_
+
 # YetAnotherConfigLib (YACL)
 
 ## FASTJSON2
