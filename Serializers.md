@@ -1,4 +1,6 @@
-# FASTJSON 2
+# YetAnotherConfigLib (YACL)
+
+## FASTJSON2
 
 ```java
     public static ConfigClassHandler<Config> HANDLER = ConfigClassHandler.createBuilder(Config.class)
